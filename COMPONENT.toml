@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-pr"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "pr(1)-compatible page formatter for printing"
+upstream = []
+
+[contract]
+provides = ["pr"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
