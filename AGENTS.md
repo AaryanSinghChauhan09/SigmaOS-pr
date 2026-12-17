@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - pr(1)-compatible page formatter for printing
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pr-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
