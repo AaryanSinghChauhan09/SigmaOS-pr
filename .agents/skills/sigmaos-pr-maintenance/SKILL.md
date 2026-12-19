@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pr-maintenance
-description: Maintain SigmaOS-pr (system): pr(1)-compatible page formatter for printing
+description: "Maintain SigmaOS-pr (system): pr(1)-compatible page formatter for printing"
 ---
 
 # SigmaOS-pr Maintenance & Parity Skill
