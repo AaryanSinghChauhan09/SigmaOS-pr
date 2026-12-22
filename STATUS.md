@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  pr
+- Provides:  `pr`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
