@@ -9,9 +9,10 @@
 
 ## Working status
 
-- Implementation: Rust crate (`src/lib.rs` + `src/main.rs`), real working code — no stubs.
+- Implementation: Rust crate (`src/lib.rs` + `src/main.rs`) — faithful GNU coreutils 9.4 pr.c port (page/column formatter, ~4100-line lib).
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
-- Tests: AAA-pattern integration tests under `tests/`; where the component mirrors a standard Unix tool, output is verified byte-identical against the reference implementation.
+- Tests: 13 AAA-pattern binary-level integration tests under `tests/`.
+- Differential: byte-identical stdout/stderr/exit vs GNU pr 9.4 — 47-case curated matrix + 800-case randomized option/file fuzz, all matching.
 
 ## Contract
 

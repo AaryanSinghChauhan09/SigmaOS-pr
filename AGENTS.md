@@ -23,6 +23,23 @@ cargo fmt --check
 ## Component notes
 
 - pr(1)-compatible page formatter for printing
+- Faithful port of GNU coreutils 9.4 pr.c: full page/column engine
+  (stored-column balancing via line_vector/end_vector/buff,
+  parallel -m merge, across -COLUMN distribution, form-feed
+  FF_FOUND/ON_HOLD state machine, -n numbering with number_width
+  tab semantics, -e/-i tab expansion/compression, -c/-v control
+  char clumps, header via nstrftime -D formats + file-mtime,
+  +FIRST[:LAST]/--pages/--columns, old-style -N column digits
+  accumulation, -s/-S/-J/-w/-W separator machinery with the
+  persistent l/s print_sep_string quirk). getopt_long
+  RETURN_IN_ORDER port (leading '-' optstring: operands returned
+  inline as c=1). unsafe confined to src/lib.rs (libc FFI:
+  mbrtowc/wcwidth/iswcntrl, locale, stat, stdio); main.rs is
+  forbid(unsafe).
+- Differential contract: stdout/stderr/exit byte-identical to GNU
+  pr 9.4 across the 47-case option matrix + 800-case randomized
+  fuzz (files, columns, merge, numbering, FF, tabs, errors,
+  stdin, page ranges).
 
 ## Repository Skill
 

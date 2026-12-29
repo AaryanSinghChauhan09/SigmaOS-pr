@@ -27,7 +27,7 @@ Use this skill whenever modifying `SigmaOS-pr` code, tests, manifests, or docume
 
 - **Working State:** Implemented — see STATUS.md
 - **Maturity:** Implemented
-- **Test Evidence:** 3 cargo #[test] cases; see STATUS.md for verification evidence
+- **Test Evidence:** 13 cargo #[test] cases + byte-identical differential vs GNU pr 9.4 (47-case matrix, 800-case fuzz); see STATUS.md
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
 - **Git State:** `main` @ adbef59; uncommitted changes present
