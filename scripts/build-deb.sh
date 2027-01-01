@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: pr(1)-compatible page formatter for printing
- pr(1)-compatible page formatter for printing
+ SigmaOS component: pr(1)-compatible page formatter for printing
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
